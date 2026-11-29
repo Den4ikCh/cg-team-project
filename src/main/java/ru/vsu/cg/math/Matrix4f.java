@@ -60,6 +60,76 @@ public class Matrix4f {
         return new Matrix4f(res);
     }
 
+    // --- АФФИННЫЕ ПРЕОБРАЗОВАНИЯ ---
+
+    /**
+     * Матрица переноса (Translation).
+     * Сдвигает точку на (dx, dy, dz).
+     */
+    public static Matrix4f translation(float dx, float dy, float dz) {
+        Matrix4f m = new Matrix4f(); // По умолчанию единичная
+        m.m03 = dx;
+        m.m13 = dy;
+        m.m23 = dz;
+        return m;
+    }
+
+    /**
+     * Матрица масштабирования (Scaling).
+     */
+    public static Matrix4f scaling(float sx, float sy, float sz) {
+        Matrix4f m = new Matrix4f();
+        m.m00 = sx;
+        m.m11 = sy;
+        m.m22 = sz;
+        return m;
+    }
+
+    /**
+     * Матрица поворота вокруг оси X.
+     * @param angle Угол в радианах.
+     */
+    public static Matrix4f rotationX(float angle) {
+        Matrix4f m = new Matrix4f();
+        float cos = (float) Math.cos(angle);
+        float sin = (float) Math.sin(angle);
+        m.m11 = cos;
+        m.m12 = -sin;
+        m.m21 = sin;
+        m.m22 = cos;
+        return m;
+    }
+
+    /**
+     * Матрица поворота вокруг оси Y.
+     * @param angle Угол в радианах.
+     */
+    public static Matrix4f rotationY(float angle) {
+        Matrix4f m = new Matrix4f();
+        float cos = (float) Math.cos(angle);
+        float sin = (float) Math.sin(angle);
+        m.m00 = cos;
+        m.m02 = sin;
+        m.m20 = -sin;
+        m.m22 = cos;
+        return m;
+    }
+
+    /**
+     * Матрица поворота вокруг оси Z.
+     * @param angle Угол в радианах.
+     */
+    public static Matrix4f rotationZ(float angle) {
+        Matrix4f m = new Matrix4f();
+        float cos = (float) Math.cos(angle);
+        float sin = (float) Math.sin(angle);
+        m.m00 = cos;
+        m.m01 = -sin;
+        m.m10 = sin;
+        m.m11 = cos;
+        return m;
+    }
+
     public float[] toArray() {
         return new float[]{
                 m00, m01, m02, m03,
