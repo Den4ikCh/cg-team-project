@@ -17,9 +17,9 @@ public class GraphicConveyor {
         Vector3f resultX = new Vector3f(up).cross(resultZ);
         Vector3f resultY = new Vector3f(resultZ).cross(resultX);
 
-        resultX.normalize();
-        resultY.normalize();
-        resultZ.normalize();
+        resultX.normalized();
+        resultY.normalized();
+        resultZ.normalized();
 
         float[] matrix = new float[]{
                 resultX.x, resultY.x, resultZ.x, 0,

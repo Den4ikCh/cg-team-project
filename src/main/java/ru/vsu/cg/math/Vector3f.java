@@ -1,6 +1,8 @@
 
 package ru.vsu.cg.math;
 
+import java.util.Objects;
+
 /**
  * Трёхмерный вектор с координатами типа float.
  *
@@ -172,7 +174,7 @@ public class Vector3f {
      *
      * @return текущий вектор
      */
-    public Vector3f normalize() {
+    public Vector3f normalized() {
         float len = length();
 
         if (len != 0) {
@@ -192,23 +194,56 @@ public class Vector3f {
      * @return новый нормализованный вектор
      */
     public static Vector3f normalize(Vector3f vector) {
-        return new Vector3f(vector).normalize();
+        return new Vector3f(vector).normalized();
     }
 
+
     /**
-     * Сравнивает координаты векторов с допустимой
-     * абсолютной погрешностью 10^-7.
+     * Сравнивает координаты векторов с абсолютной
+     * погрешностью 10^-7.
      *
      * @param other сравниваемый вектор
-     * @return true, если разность каждой пары координат
-     *         меньше допустимой погрешности
+     * @return true, если координаты приблизительно равны
      */
-    public boolean equals(Vector3f other) {
+    public boolean approximatelyEquals(Vector3f other) {
+        if (other == null) return false;
+
         final float eps = 1e-7f;
 
         return Math.abs(x - other.x) < eps
                 && Math.abs(y - other.y) < eps
                 && Math.abs(z - other.z) < eps;
+    }
+
+    /**
+     * Проверяет точное равенство координат векторов.
+     *
+     * @param o сравниваемый объект
+     * @return true, если координаты совпадают
+     */
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (o == null || getClass() != o.getClass()) return false;
+
+        Vector3f other = (Vector3f) o;
+
+        return Float.compare(x, other.x) == 0
+                && Float.compare(y, other.y) == 0
+                && Float.compare(z, other.z) == 0;
+    }
+
+    /**
+     * Вычисляет хеш-код на основе координат вектора.
+     *
+     * @return хеш-код вектора
+     */
+    @Override
+    public int hashCode() {
+        int result = Float.hashCode(x);
+        result = 31 * result + Float.hashCode(y);
+        result = 31 * result + Float.hashCode(z);
+        return result;
     }
 
     /**
