@@ -4,7 +4,27 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="60a418a0-6f84-4abb-a894-87ccdf89cdfe" name="Changes" comment="" />
+    <list default="true" id="60a418a0-6f84-4abb-a894-87ccdf89cdfe" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jogamp_jogl_jogl_all_2_3_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jogamp_jogl_jogl_all_main_2_3_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jogamp_jogl_jogl_all_natives_android_aarch64_2_3_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jogamp_jogl_jogl_all_natives_android_armv6_2_3_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jogamp_jogl_jogl_all_natives_linux_amd64_2_3_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jogamp_jogl_jogl_all_natives_linux_armv6_2_3_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jogamp_jogl_jogl_all_natives_linux_armv6hf_2_3_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jogamp_jogl_jogl_all_natives_linux_i586_2_3_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jogamp_jogl_jogl_all_natives_macosx_universal_2_3_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jogamp_jogl_jogl_all_natives_solaris_amd64_2_3_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jogamp_jogl_jogl_all_natives_solaris_i586_2_3_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jogamp_jogl_jogl_all_natives_windows_amd64_2_3_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_jogamp_jogl_jogl_all_natives_windows_i586_2_3_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/app.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/math/math.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/render/render.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ui/ui.iml" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,81 +33,81 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "KWP22222"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;KWP22222&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Den4ikCh/cg-team-project.git",
-    "accountId": "c0911161-92a0-43bd-a7ba-6cdf3c3e72b6"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Den4ikCh/cg-team-project.git&quot;,
+    &quot;accountId&quot;: &quot;c0911161-92a0-43bd-a7ba-6cdf3c3e72b6&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1141597880319933" />
-      <entry key="MS500" value="2.8543825755426786" />
-      <entry key="S2" value="7.339548477743545" />
-      <entry key="S5" value="12.031748401937532" />
-      <entry key="S10" value="15.430456487002873" />
-      <entry key="S30" value="19.994974222550532" />
-      <entry key="S60" value="23.78272904366579" />
-      <entry key="M2" value="27.55969713832808" />
-      <entry key="M5" value="30.99463151954543" />
-      <entry key="M10" value="32.413986434176536" />
-      <entry key="M15" value="32.92314987096768" />
-      <entry key="M30" value="33.45156099090962" />
-      <entry key="H1" value="33.72322701864117" />
-      <entry key="H2" value="33.86096878147054" />
-      <entry key="H4" value="33.9303224069752" />
-      <entry key="D1" value="33.9883645017046" />
-      <entry key="W1" value="33.99833723242414" />
+      <entry key="MS100" value="7.506828422375204E-25" />
+      <entry key="MS500" value="1.7276999408690068E-5" />
+      <entry key="S2" value="0.23959902014621207" />
+      <entry key="S5" value="2.347396459831322" />
+      <entry key="S10" value="5.24552019798076" />
+      <entry key="S30" value="9.089033485189656" />
+      <entry key="S60" value="10.796490258375886" />
+      <entry key="M2" value="14.642564028769703" />
+      <entry key="M5" value="28.05747119670599" />
+      <entry key="M10" value="40.677195370750866" />
+      <entry key="M15" value="46.90094177341417" />
+      <entry key="M30" value="54.55718538683721" />
+      <entry key="H1" value="59.02982606438962" />
+      <entry key="H2" value="61.449211520703756" />
+      <entry key="H4" value="62.70771921303077" />
+      <entry key="D1" value="63.782234280804744" />
+      <entry key="W1" value="63.96883165681127" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0" />
+      <entry key="M5" value="1.0" />
+      <entry key="M10" value="1.0" />
+      <entry key="M15" value="1.0" />
+      <entry key="M30" value="1.0" />
+      <entry key="H1" value="1.0" />
+      <entry key="H2" value="1.0" />
+      <entry key="H4" value="1.0" />
+      <entry key="D1" value="1.0" />
+      <entry key="W1" value="1.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.070214910865513" />
-      <entry key="MS500" value="2.832438577677503" />
-      <entry key="S2" value="7.3245471231993475" />
-      <entry key="S5" value="12.021850654907672" />
-      <entry key="S10" value="15.424117032677502" />
-      <entry key="S30" value="19.992131289018413" />
-      <entry key="S60" value="23.780918806961758" />
-      <entry key="M2" value="27.558585783167427" />
-      <entry key="M5" value="30.99411023423989" />
-      <entry key="M10" value="32.4137097942989" />
-      <entry key="M15" value="32.92296160826728" />
-      <entry key="M30" value="33.451464866395256" />
-      <entry key="H1" value="33.72317844353392" />
-      <entry key="H2" value="33.860944363841654" />
-      <entry key="H4" value="33.93031016540637" />
-      <entry key="D1" value="33.98836245687377" />
-      <entry key="W1" value="33.9983369401933" />
+      <entry key="MS100" value="1.5966689667698308E-13" />
+      <entry key="MS500" value="0.0027654049706060508" />
+      <entry key="S2" value="0.45298194704673617" />
+      <entry key="S5" value="2.8647776876568454" />
+      <entry key="S10" value="5.956309046098298" />
+      <entry key="S30" value="9.97852336189316" />
+      <entry key="S60" value="11.739144059179905" />
+      <entry key="M2" value="15.613193521732464" />
+      <entry key="M5" value="29.04533944354283" />
+      <entry key="M10" value="41.67098881108106" />
+      <entry key="M15" value="47.89676021489886" />
+      <entry key="M30" value="55.55506821365662" />
+      <entry key="H1" value="60.02875987395965" />
+      <entry key="H2" value="62.448676381702334" />
+      <entry key="H4" value="63.70745111353643" />
+      <entry key="D1" value="64.78218952227012" />
+      <entry key="W1" value="64.96882526086891" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3O3MVUepyzln7UyxGCDOZukrery" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -99,7 +119,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "feature/render",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/home/elena/Desktop/CGVSU/full/cg-team-project/pom.xml",
     "node.js.detected.package.eslint": "true",
