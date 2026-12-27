@@ -22,10 +22,10 @@ public class GraphicConveyor {
         resultZ.normalized();
 
         float[] matrix = new float[]{
-                resultX.x, resultY.x, resultZ.x, 0,
-                resultX.y, resultY.y, resultZ.y, 0,
-                resultX.z, resultY.z, resultZ.z, 0,
-                -resultX.dot(eye), -resultY.dot(eye), -resultZ.dot(eye), 1
+                resultX.x, resultX.y, resultX.z, -resultX.dot(eye),
+                resultY.x, resultY.y, resultY.z, -resultY.dot(eye),
+                resultZ.x, resultZ.y, resultZ.z, -resultZ.dot(eye),
+                0, 0, 0, 1
         };
         return new Matrix4f(matrix);
     }
