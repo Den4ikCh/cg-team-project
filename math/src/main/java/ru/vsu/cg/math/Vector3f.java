@@ -1,8 +1,6 @@
 
 package ru.vsu.cg.math;
 
-import java.util.Objects;
-
 /**
  * Трёхмерный вектор с координатами типа float.
  *

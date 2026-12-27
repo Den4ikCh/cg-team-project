@@ -1,4 +1,4 @@
-package ru.vsu.cg.render_engine;
+package ru.vsu.cg.render;
 
 import ru.vsu.cg.math.Matrix4f;
 import ru.vsu.cg.math.Vector3f;
