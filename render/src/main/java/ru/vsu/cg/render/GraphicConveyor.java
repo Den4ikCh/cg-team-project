@@ -42,8 +42,8 @@ public class GraphicConveyor {
         result.m00 = tangentMinusOnDegree / aspectRatio;
         result.m11 = tangentMinusOnDegree;
         result.m22 = (farPlane + nearPlane) / (farPlane - nearPlane);
-        result.m23 = 1.0F;
-        result.m32 = 2 * (nearPlane * farPlane) / (nearPlane - farPlane);
+        result.m23 = 2 * (nearPlane * farPlane) / (nearPlane - farPlane);
+        result.m32 = 1.0F;
         result.m33 = 0.0f;
 
         return result;
