@@ -5,8 +5,28 @@ import ru.vsu.cg.math.Vector3f;
 
 public class GraphicConveyor {
 
-    public static Matrix4f rotateScaleTranslate() {
-        return new Matrix4f();
+    public static Matrix4f rotateScaleTranslate(Vector3f translation, Vector3f rotation, Vector3f scale) {
+        Matrix4f scaleMatrix = Matrix4f.scaling(
+                scale.x, scale.y, scale.z
+        );
+
+        Matrix4f rotationX = Matrix4f.rotationX(rotation.x);
+        Matrix4f rotationY = Matrix4f.rotationY(rotation.y);
+        Matrix4f rotationZ = Matrix4f.rotationZ(rotation.z);
+
+        Matrix4f rotationMatrix = Matrix4f.mul(
+                rotationZ,
+                Matrix4f.mul(rotationY, rotationX)
+        );
+
+        Matrix4f translationMatrix = Matrix4f.translation(
+                translation.x, translation.y, translation.z
+        );
+
+        return Matrix4f.mul(
+                translationMatrix,
+                Matrix4f.mul(rotationMatrix, scaleMatrix)
+        );
     }
 
     public static Matrix4f lookAt(Vector3f eye, Vector3f target) {
